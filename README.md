@@ -9,7 +9,7 @@ Rent-Free in the Cloud — a single line giving the funniest excuse a human give
 ## Run it
 
 ```sh
-cat entry.txt
+node main.ts
 ```
 
 ---
